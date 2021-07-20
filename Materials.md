@@ -20,19 +20,19 @@
 - Курсы по античной философии:
 	- [Лекции Алымовой Е.В.](https://vk.com/music/playlist/-140355142_58)
 	- [Лекции Бугая Д.В.](https://vk.com/music/playlist/580966583_30)
-	- [Лекции Месяц С.В.](https://vk.com/music/playlist/-125773980_84882199)
-
+	- [Лекции Месяц С.В.](https://vk.com/music/playlist/-125773980_84882199) 
+<br /> <br />
 - [Позднеантичная и раннехристианская философия](https://vk.com/music/playlist/409027352_85034460_dc740346af5cc3308a), Светлов Р.В.
 - [Введение в философию Аристотеля](https://magisteria.ru/category/aristotle-intro), Мельников С.А.
-- [Лекции по Аристотелю](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY), Бугай Д.В.
-
-- [Средневековая философия](https://vk.com/music/playlist/409027352_85034655_b5e8c0a19588c7c500), Шмонин Д.В.
-
-- [Новое время](https://www.youtube.com/playlist?list=PLPXW9MnayVP4PulLi8YqJSq0eosdVgzva), Васильев В.В.
-
+- [Лекции по Аристотелю](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY), Бугай Д.В. 
+ <br /> <br />
+- [Средневековая философия](https://vk.com/music/playlist/409027352_85034655_b5e8c0a19588c7c500), Шмонин Д.В. 
+ <br /> <br />
+- [Новое время](https://www.youtube.com/playlist?list=PLPXW9MnayVP4PulLi8YqJSq0eosdVgzva), Васильев В.В. 
+<br /> <br />
 - [Немецкая классическая философия](https://vk.com/music/playlist/-140355142_29), Резвых П.В.
 - [Лекции о Канте](https://vk.com/music/playlist/-80740376_65977261), Резвых П.В.
-
+<br /> <br />
 - [Лекции о Витгенштейне](https://vk.com/music/playlist/-122329132_85330735), Сокулер З.А.
 
 Большинство аудиолекций можно найти на рутрекере.
