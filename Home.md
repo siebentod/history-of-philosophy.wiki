@@ -10,7 +10,7 @@
 # Энциклопедии:
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)
 - [https://iphlib.ru](https://iphlib.ru)
-- [Internet Encyclopedia of Philosophy | An encyclopedia of philosophy articles written by professional philosophers.](https://iep.utm.edu/)
+- [Internet Encyclopedia of Philosophy](https://iep.utm.edu/)
 - [Philosophy.ru](http://www.philosophy.ru/) - переводы статей Стэнфордской энциклопедии
 - Английская википедия
 - На русском также можно просто гуглить «%запрос% энциклопедия»
