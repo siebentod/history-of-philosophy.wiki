@@ -50,6 +50,7 @@
 - [Канал Е.В. Косиловой](https://www.youtube.com/channel/UCDRRm5ol-OwoUv6hnW7ghdw/), доцента МГУ, есть курсы лекций по гносеологии и философии математики. Также есть много её лекций на рутрекере
 - «[Insolarance Cult](https://www.youtube.com/c/InsolaranceCult)». Интервью с разными гостями, в основном по современной философии
 - [Daniel Bonevac](https://www.youtube.com/user/PhiloofAlexandria/). Недлинные ролики по самым разным темам, есть также полноценные лекции. Видео дохрена, рассказывает просто, особенно хорошие по Витгенштейну
+- [Hermitix Podcast](https://www.youtube.com/channel/UCIVH4QDljPUKZHqgER3GGgA). Всякая магия на английском
 
 ***
 
