@@ -16,19 +16,27 @@
 
 Также на русском можно просто гуглить «%запрос% энциклопедия», будут варианты с различных агрегаторов энциклопедий (эти энциклопедии можно найти и в PDF, но мало у кого есть таланты и способности пользоваться ими в таком формате).
 
-# Лекции:
-- Курсы по античной философии:
+# Курсы лекций:
+- Философия Античности:
 	- [Лекции Алымовой Е.В.](https://vk.com/music/playlist/-140355142_58)
 	- [Лекции Бугая Д.В.](https://vk.com/music/playlist/580966583_30)
 	- [Лекции Месяц С.В.](https://vk.com/music/playlist/-125773980_84882199) 
 <br /> <br />
+- Аристотель:
+	- [Лекции Бугая Д.В.](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY)
+	- [Лекции Мельникова С.А.](https://magisteria.ru/category/aristotle-intro)
+	- [Лекции Месяц С.В.](https://www.youtube.com/playlist?list=PLjRdPAc7-AcLBcU6DNtsd13Q3sbrQXtev)
+ <br /> <br />
 - [Позднеантичная и раннехристианская философия](https://vk.com/music/playlist/409027352_85034460_dc740346af5cc3308a), Светлов Р.В.
-- [Введение в философию Аристотеля](https://magisteria.ru/category/aristotle-intro), Мельников С.А.
-- [Лекции по Аристотелю](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY), Бугай Д.В. 
+- [Неоплатонизм: от Плотина до Прокла](https://www.youtube.com/playlist?list=PLjRdPAc7-AcI92eQYjOcU_Lc1xQmoVmMI), Месяц С.В.
  <br /> <br />
-- [Средневековая философия](https://vk.com/music/playlist/409027352_85034655_b5e8c0a19588c7c500), Шмонин Д.В. 
+- Философия Средневековья:
+	- [Лекции Шмонина Д.В.](https://vk.com/music/playlist/409027352_85034655_b5e8c0a19588c7c500)  
+	- [Лекции Майорова Г.Г.](https://vk.com/music/playlist/370414335_85060946_b6b00a99d731f0f987)
  <br /> <br />
-- [Новое время](https://www.youtube.com/playlist?list=PLPXW9MnayVP4PulLi8YqJSq0eosdVgzva), Васильев В.В. 
+- Философия Нового Времени:
+	- [Лекции Васильева В.В.](https://www.youtube.com/playlist?list=PLPXW9MnayVP4PulLi8YqJSq0eosdVgzva)
+	- [Лекции Майорова Г.Г.](https://vk.com/music/playlist/370414335_85060943)
 <br /> <br />
 - [Немецкая классическая философия](https://vk.com/music/playlist/-140355142_29), Резвых П.В.
 - [Лекции о Канте](https://vk.com/music/playlist/-80740376_65977261), Резвых П.В.
