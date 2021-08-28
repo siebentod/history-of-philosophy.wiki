@@ -48,6 +48,8 @@
 *   [Васильев В.В.](https://www.youtube.com/playlist?list=PLPXW9MnayVP4PulLi8YqJSq0eosdVgzva) Youtube, 42 видео
 *   [Майоров Г.Г.](https://vk.com/music/playlist/370414335_85060943) VK, 16 лекций
 
+ <br>
+
 *   [Немецкая классическая философия, Резвых П.В.](https://vk.com/music/playlist/-140355142_29) VK, 19 лекций
 *   [Курс о Канте, Резвых П.В.](https://vk.com/music/playlist/-80740376_65977261) VK, 20 лекций
 *   [Курс о Витгенштейне, Сокулер З.А.](https://vk.com/music/playlist/-122329132_85330735) VK, 10 лекций
