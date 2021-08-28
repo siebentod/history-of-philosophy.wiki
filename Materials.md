@@ -75,7 +75,7 @@
 *   [Hermitix Podcast](https://www.youtube.com/channel/</li>UCIVH4QDljPUKZHqgER3GGgA). Всякая магия на английском, беседы с гостями-специалистами
 *   [Библиотека Достоевского](https://www.youtube.com/channel/UCsWlatWZG_yGqghYYai2DEQ/videos). Всякая гуманитарщина, в том числе и философия
 *   [Teach-in](https://www.youtube.com/c/NAUKA0/playlists?view=50&shelf_id=8). Лекции преподавателей МГУ. Не только по философии, по ссылке плейлисты по философии
-*   [Сайт Magisteria.ru](https://magisteria.ru/). Лекции по гуманитарщине, есть несколько курсов лекций по философии
+*   Сайт [Magisteria.ru](https://magisteria.ru/). Лекции по гуманитарщине, есть несколько курсов лекций по философии
 
 </main>
 
