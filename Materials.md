@@ -23,7 +23,7 @@
 
 Философия Античности:
 
-*   ! [Бугай Д.В.](https://vk.com/wall-201515597_379) VK (+yandexdisk), 18 лекций
+*   🔥 [Бугай Д.В.](https://vk.com/wall-201515597_379) VK (+yandexdisk), 18 лекций
 *   [Алымова Е.В.](https://vk.com/music/playlist/-140355142_58) VK, 9 лекций
 *   [Месяц С.В.](https://vk.com/music/playlist/-125773980_84882199) VK, 18 лекций
 
@@ -31,7 +31,7 @@
 
 *   [Мельников С.А.](https://magisteria.ru/category/aristotle-intro) Magisteria, 8 лекций
 *   [Месяц С.В.](https://www.youtube.com/playlist?list=PLjRdPAc7-AcLBcU6DNtsd13Q3sbrQXtev) Youtube, 9 лекций
-*   ! [Бугай Д.В.](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY) Youtube, 14 лекций (курс от преемников Платона до неоплатоников, но больше всего по Аристотелю)
+*   🔥 [Бугай Д.В.](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY) Youtube, 14 лекций (курс от преемников Платона до неоплатоников, но больше всего по Аристотелю)
 
 После Аристотеля:
 
@@ -52,11 +52,11 @@
 
 *   [Немецкая классическая философия, Резвых П.В.](https://vk.com/music/playlist/-140355142_29) VK, 19 лекций
 *   [Курс о Канте, Резвых П.В.](https://vk.com/music/playlist/-80740376_65977261) VK, 20 лекций
-* [! Новый курс Васильева по НКФ](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAhxK1YOQThJTrhJtmZwKnM), Youtube, 13 лекций
+*   [🔥 Новый курс Васильева по НКФ](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAhxK1YOQThJTrhJtmZwKnM), Youtube, 13 лекций
 
  <br>
 
-*   ! Новый курс История русской философии, Козырев А.П. [Часть 1](https://www.youtube.com/playlist?list=PLcsjsqLLSfNBav1vdFJt0iGLw8_X8_bhY), [Часть 2](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAinwsjaJvZXBKVFEWrpIoD), Youtube, 13 + 15 лекций
+*   🔥 Новый курс История русской философии, Козырев А.П. [Часть 1](https://www.youtube.com/playlist?list=PLcsjsqLLSfNBav1vdFJt0iGLw8_X8_bhY), [Часть 2](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAinwsjaJvZXBKVFEWrpIoD), Youtube, 13 + 15 лекций
 *   [Курс о Витгенштейне, Сокулер З.А.](https://vk.com/music/playlist/-122329132_85330735) VK, 10 лекций
 *   (To be continued...)
 
