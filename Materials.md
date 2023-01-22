@@ -12,7 +12,7 @@
 ## Энциклопедии
 
 *   [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/). Топовая англоязычная интернет-энциклопедия. Есть "аналитические конспекты" философских трудов. Сложные.
-*   [](https://iphlib.ru)[Новая философская энциклопедия](https://iphlib.ru)
+*   [Новая философская энциклопедия](https://iphlib.ru)
 *   [Internet Encyclopedia of Philosophy](https://iep.utm.edu/). Как SEP, только чуть проще
 *   [Англоязычная википедия](https://en.wikipedia.org/wiki/Western_philosophy). По качеству примерно как IEP, иногда даже лучше. На русскоязычной википедии также порой бывают неплохие статьи, особенно посвященные персоналиям (но в целом доверять ей скорее не рекомендуется)
 *   [Philosophy.ru](http://www.philosophy.ru/) Переводы статей Стэнфордской энциклопедии, в основном по аналитической философии
@@ -23,15 +23,15 @@
 
 Философия Античности:
 
+*   ! [Бугай Д.В.](https://vk.com/wall-201515597_379) VK (+yandexdisk), 18 лекций
 *   [Алымова Е.В.](https://vk.com/music/playlist/-140355142_58) VK, 9 лекций
-*   [Бугай Д.В.](https://vk.com/music/playlist/580966583_30) VK, 18 лекций
 *   [Месяц С.В.](https://vk.com/music/playlist/-125773980_84882199) VK, 18 лекций
 
 Аристотель:
 
-*   [Бугай Д.В.](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY) Youtube, 14 лекций
 *   [Мельников С.А.](https://magisteria.ru/category/aristotle-intro) Magisteria, 8 лекций
 *   [Месяц С.В.](https://www.youtube.com/playlist?list=PLjRdPAc7-AcLBcU6DNtsd13Q3sbrQXtev) Youtube, 9 лекций
+*   ! [Бугай Д.В.](https://www.youtube.com/playlist?list=PLcsjsqLLSfNAGF8trDL5rg1plyoFEZHwY) Youtube, 14 лекций (курс от преемников Платона до неоплатоников, но больше всего по Аристотелю)
 
 После Аристотеля:
 
